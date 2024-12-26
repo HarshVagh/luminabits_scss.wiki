@@ -1,4 +1,4 @@
-# SCSS Global Styles File (`_global.scss`) 🌐
+# Global Styles (`_global.scss`) 🌐
 
 The `_global.scss` file establishes the foundational styles for your LuminaBits projects. It includes global typography, body styles, utility classes, and form controls to ensure consistency across the application.
 
