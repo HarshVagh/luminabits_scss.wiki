@@ -4,27 +4,27 @@ The `luminabits_scss` library is organized to promote modularity and ease of mai
 
 ```
 luminabits_scss/
-├── dist/               # Compiled CSS files
-│   └── main.css        # Main compiled CSS file
-├── src/                # Source SCSS files
-│   ├── base/           # Base styles (resets, typography)
-│   │   ├── _reset.scss # CSS reset styles
-│   │   ├── _typography.scss # Typography styles
-│   ├── components/     # Component-specific styles (buttons, cards)
-│   │   ├── _buttons.scss # Styles for buttons
-│   │   ├── _cards.scss   # Styles for card components
-│   ├── layouts/        # Layout styles (grid, header)
-│   │   ├── _grid.scss    # Grid system styles
-│   │   ├── _header.scss  # Header styles
-│   ├── themes/         # Theme styles (dark, light)
-│   │   ├── _dark.scss    # Styles for dark theme
-│   │   ├── _light.scss   # Styles for light theme
-│   ├── utilities/      # Utility classes and mixins
-│   │   ├── _mixins.scss  # Reusable mixins
-│   │   ├── _variables.scss # SCSS variables
-│   └── main.scss       # Main SCSS file importing all partials
-├── LICENSE             # License information
-└── package.json        # Project metadata and dependencies
+├── dist/                      # Compiled CSS files
+│   └── main.css               # Main compiled CSS file
+├── src/                       # Source SCSS files
+│   ├── base/                  # Base styles (resets, typography)
+│   │   ├── _reset.scss        # CSS reset styles
+│   │   ├── _typography.scss   # Typography styles
+│   ├── components/            # Component-specific styles (buttons, cards)
+│   │   ├── _buttons.scss      # Styles for buttons
+│   │   ├── _cards.scss        # Styles for card components
+│   ├── layouts/               # Layout styles (grid, header)
+│   │   ├── _grid.scss         # Grid system styles
+│   │   ├── _header.scss       # Header styles
+│   ├── themes/                # Theme styles (dark, light)
+│   │   ├── _dark.scss         # Styles for dark theme
+│   │   ├── _light.scss        # Styles for light theme
+│   ├── utilities/             # Utility classes and mixins
+│   │   ├── _mixins.scss       # Reusable mixins
+│   │   ├── _variables.scss    # SCSS variables
+│   └── main.scss              # Main SCSS file importing all partials
+├── LICENSE                    # License information
+└── package.json               # Project metadata and dependencies
 ```
 
 ### Folder Details
