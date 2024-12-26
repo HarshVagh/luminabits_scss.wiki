@@ -13,11 +13,11 @@ Before using the LuminaBits SCSS library, ensure you have the following tools in
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/luminabits-scss.git
+   git clone https://github.com/HarshVagh/luminabits_scss.git
    ```
 2. Navigate to the project directory:
    ```bash
-   cd luminabits-scss
+   cd luminabits_scss
    ```
 3. Install dependencies (if applicable):
    ```bash
