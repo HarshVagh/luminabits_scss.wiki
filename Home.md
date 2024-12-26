@@ -13,12 +13,9 @@ Welcome to the official documentation for the LuminaBits SCSS library! This libr
 Begin by exploring the [Getting Started](Getting-Started) page to set up and integrate the SCSS library into your project.
 
 ## Table of Contents 📚
-1. [Getting Started]()
-2. [Directory Structure]()
-3. [Usage Guidelines]()
-4. [Customization]()
-5. [Components Reference]()
-6. [Contribution Guidelines]()
+1. [Getting Started](https://github.com/HarshVagh/luminabits_scss/wiki/Getting-Started)
+2. [Directory Structure](https://github.com/HarshVagh/luminabits_scss/wiki/Directory-Structure)
+3. [Usage Guidelines](https://github.com/HarshVagh/luminabits_scss/wiki/Usage-Guidelines)
 
 ## About LuminaBits 🌟
 LuminaBits is a suite of projects designed to showcase modern software development techniques and serve as a portfolio for innovative solutions in various domains. The SCSS library is a core component, ensuring design consistency across all projects.
